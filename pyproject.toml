@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scripts-installer"
+version = "0.1.0"
+description = "Cross-platform installer for Python, Bash, and other user scripts."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+scripts-installer = "script_installer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
